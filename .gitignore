@@ -1,5 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0 OR ISC OR MIT
 
+# OCaml build artifacts
+_build/
+
 .direnv
 .vscode
 .idea

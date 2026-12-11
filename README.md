@@ -2,6 +2,8 @@
 
 # mlkem-native
 
+OCaml bindings for all three parameter sets are in [ocaml/](ocaml/README.md).
+
 ![CI](https://github.com/pq-code-package/mlkem-native/actions/workflows/all.yml/badge.svg)
 ![Benchmarks](https://github.com/pq-code-package/mlkem-native/actions/workflows/bench.yml/badge.svg)
 ![C90](https://img.shields.io/badge/language-C90-blue.svg)
